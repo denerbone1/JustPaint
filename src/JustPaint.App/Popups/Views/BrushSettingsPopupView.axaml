@@ -1,0 +1,32 @@
+﻿<UserControl
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="JustPaint.App.Popups.Views.BrushSettingsPopupView">
+
+    <Border
+        Background="#202020"
+        BorderBrush="#404040"
+        BorderThickness="1"
+        CornerRadius="8"
+        Padding="16">
+
+        <StackPanel Spacing="10">
+
+            <TextBlock
+                Text="Brush Settings"
+                FontSize="18"/>
+
+            <TextBlock
+                Text="Size"/>
+
+            <Slider
+                x:Name="SizeSlider"
+                Minimum="1"
+                Maximum="100"
+                Value="1"/>
+
+        </StackPanel>
+
+    </Border>
+
+</UserControl>
